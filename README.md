@@ -1,6 +1,6 @@
 # Iron-House
 pagina de gestion de gimnasio utilizando python para el backend 
-# FitHub API (FastAPI + PostgreSQL)
+# Iron-House API (FastAPI + PostgreSQL)
 
 **Sin gestión de clases ni control de accesos. Pagos simulados (toggle a pagado).**
 
